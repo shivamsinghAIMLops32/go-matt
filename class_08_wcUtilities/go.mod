@@ -1,0 +1,3 @@
+module wcutility
+
+go 1.27.0
